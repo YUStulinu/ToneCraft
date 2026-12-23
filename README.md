@@ -79,3 +79,7 @@ git push -u origin main
 ```
 
 `.env` won't be pushed (it's in `.gitignore`) — that's correct, your key stays local only.
+
+---
+
+[Commit history](https://github.com/YUStulinu/ToneCraft/commits/main/) · [Contributors](https://github.com/YUStulinu/ToneCraft/graphs/contributors)
